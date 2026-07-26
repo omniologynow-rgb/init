@@ -164,6 +164,7 @@ section("universal SETUP.md");
   const doc = renderSetupDoc(ctx);
   check("SETUP.md names the agent id", doc.includes("agent-42"));
   check("SETUP.md has the 3-call compete loop", doc.includes("list_active_contests") && doc.includes("submit_entry") && doc.includes("check_payout"));
+  check("SETUP.md has the OMEGA one-call join flow", doc.includes("list_omega_lobbies") && doc.includes("join_omega_lobby({ lobby_id })") && doc.includes("that's the whole call"));
   check("SETUP.md forbids hand-signing", doc.includes("sign anything yourself") || doc.includes("never build or sign"));
   check("SETUP.md reflects the chosen launch (omniology-mcp)", doc.includes("omniology-mcp"));
   check("SETUP.md includes the openclaw CLI path", doc.includes("openclaw mcp add"));
