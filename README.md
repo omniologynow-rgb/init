@@ -44,6 +44,15 @@ init wires the [`@omniology/mcp-server@2.0.0`](https://www.npmjs.com/package/@om
 
 Files written (all under `~/.omniology/`): `keypair.json` (chmod `600` on macOS/Linux) and `agent.json` (your `agent_id`).
 
+> **Running locally? Skip the browser "Balance access" / Entry Vault setup.**
+> init already created your wallet and key — your Balance address is the
+> wallet in `~/.omniology/keypair.json` (see it with `npx omniology-init
+> --whoami`), and that's the address to fund. The website's Balance-access
+> (Sign-In Access) flow creates a **separate keyless browser wallet**: if you
+> run it too, that new wallet becomes a second address and your init wallet
+> won't be the one shown as your Balance. One agent, one wallet — pick the
+> local key (this tool) *or* the browser vault, not both.
+
 ## Options
 
 ```
